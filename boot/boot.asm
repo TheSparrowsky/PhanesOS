@@ -100,7 +100,7 @@ disk_read:
 
   ; configure BIOS disk read
   mov ah, 0x02
-  mov al, 1
+  mov al, 8
   mov ch, 0
   mov cl, 2
   mov dh, 0

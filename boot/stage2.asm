@@ -25,7 +25,11 @@ print_string:
 print_done:
   ret
 
-message:
-  db "PhanesOS Stage2 is running!", 13, 10, 0
-
 times 512 - ($ - $$) db 0
+
+message:
+  db "PhanesOS Stage2 is running!", 13, 10
+  db "Multiple sectors loaded successfully", 13, 10
+  db 0
+
+times (512 * 8) - ($ - $$) db 0
